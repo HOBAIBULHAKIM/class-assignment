@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+header {
+  background-color: rgb(50, 205, 177);
+  padding: 20px 40px;
+
+}
+.parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.btn h3 {
+     font-size: 19px;
+}
+.book {
+  background-color: #1a321a;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.hero{
+    display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  padding: 20px 40px;
+}
+.hero-info {
+  max-width: 600px;
+  padding-top: 20px;
+  padding-right: 140px;
+  padding-left: 140px;
+}
+.hero-info h2 {
+  font-size: 60px;
+  color: white;
+ 
+  margin-bottom: 20px;
+}
+
+.hero-info p {
+  font-size: 16px;
+  color: #1a321a;
+  margin-bottom: 30px;
+}
+
+.hero-info button {
+  background-color: #1a321a;
+  color: white;
+  border: none;
+ border-radius: 25px;
+  padding: 12px 22px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.image img {
+  width: 400px;
+  height: 400px;
+  object-fit: contain;
+}
+.section{
+    padding: 2rem 0;
+}
+.main{
+    text-align: center;
+ 
+}
+.main h4 {
+      margin-bottom: 5px;
+}
+.main h3{
+    font-weight: 400;
+olor: #1a321a;
+     font-size: 60px;
+       margin-bottom: 5px;
+}
+.main h6{
+     font-size: 15px;
+      margin-bottom: 15px;
+}
+
+.main button {
+     background-color: #1a321a;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+}
